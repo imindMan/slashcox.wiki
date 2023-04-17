@@ -10,3 +10,5 @@ Me (imindMan#8536) and xsnowstorm#4883.
 3. You can always contribute to this project, or even make a fork, copy/distribute this project. But you can't change it. (More information: this project i is under AGPL License).
 4. To be a collaborator to this project, DM me. (imindMan#8356 on discord)
 5. Have fun!
+
+(I'd love to call "slashing commands" instead of "slash commands" because "slash" is an adj, it just describes something, but "slashing" is an ING verb, it motivates people to use and develop it!)
