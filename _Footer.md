@@ -1,1 +1,0 @@
-Note: I'd love to call "slashing" commands because it makes me feel more motivated to use this bot. "Slash" is just an adjective, meaning it describes something (boring!), but "Slashing" is a Gerund/ING_Verb, meaning it motivates people to use and develop it!
