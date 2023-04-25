@@ -6,7 +6,7 @@ Here, you can find most of the good stuff for tutorial how to use this bot to de
 You will need the python interpreter (I recommend using version 3.10) and poetry (install with `pip install poetry`).
 1. Clone the repository (if you want to contribute create a fork on github and clone that).
 2. Run `make init`.
-3. Configure the bot (see [configuring-the-bot](configuring-the-bot)).
+3. Configure the bot (see [configuring-the-bot](#configuring-the-bot)).
 4. Run `make run to start the bot`.
 
 # Configuring the bot
