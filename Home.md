@@ -9,6 +9,10 @@ You will need the python interpreter (I recommend using version 3.10) and poetry
 3. Configure the bot (see [configuring-the-bot](configuring-the-bot)).
 4. Run `make run to start the bot`.
 
-#Configuring the bot
-To change the settings copy .env.example to a new file called .env and fill everything in.
+# Configuring the bot
+To change the settings copy `.env.example` to a new file called `.env` and fill everything in.
 Below are all the fields:
+```
+SLASHCOX_TOKEN=
+```
+This is the discord token of your bot.
