@@ -4,6 +4,8 @@ Just warn you real quick, so you won't have to mess up with all the code to nowh
 1. This tutorial assumes that you have known how to install discox before (not the database part because it's still in development). If you don't know how to do it, check https://github.com/v1rbox/discox/wiki and follow it alongside with this wiki.
 2. This tutorial is **different** from discox wiki in anyways. That's why, we recommend you to read it carefully and also combine with discox wiki.
 
+Below are just a quick recap on how you should install this bot.
+
 # How to setup
 You will need the python interpreter (I recommend using version 3.10) and poetry (install with `pip install poetry`).
 1. Clone the repository (if you want to contribute create a fork on github and clone that).
@@ -13,8 +15,4 @@ You will need the python interpreter (I recommend using version 3.10) and poetry
 
 # Configuring the bot
 To change the settings copy `.env.example` to a new file called `.env` and fill everything in.
-Below are all the fields:
-```
-SLASHCOX_TOKEN=
-```
-This is the discord token of your bot.
+For more information of all the fields in .env.example, check the original wiki.
