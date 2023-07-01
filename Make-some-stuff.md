@@ -7,7 +7,7 @@ First of all, create your file, let's call it "ping.py" (you can add a folder or
 ```python
 # bot/commands/ping.py
 from bot.base import BaseCommand
-
+from bot.config import Config, Embed
 
 class cmd(BaseCommand):
     name = "helloworld"
@@ -36,7 +36,7 @@ Basically the same. You just need to add a file in bot/events (or anything) and 
 
 ```python
 from bot.base import BaseEvent
-
+from bot.config import Config, Embed
 
 class Event(BaseEvent):
     name = "on_message"
@@ -51,3 +51,47 @@ I don't think I'll need to explain that. But the name attribute is always an exi
 # Implement database
 
 Basically the same as discox
+
+# Permission checking
+
+Since there's no `category.py` to have any permissions checking, we can add it under the command itself.
+Take a look at the above command that we have made.
+```python
+# bot/commands/ping.py
+from bot.base import BaseCommand
+from bot.config import Config, Embed
+
+class cmd(BaseCommand):
+    name = "helloworld"
+    description = "Print hello world"
+
+
+    async def execute(self, interaction, option: str):
+        embed = Embed(title="Hello world")
+        if option == "extra":
+            embed.set_footer("Extra note")
+
+        await interaction.response.send_message("Hello world")
+```
+
+We can add a `check_permissions` method under the `cmd` class. So the whole class should be look like this.
+```python
+# bot/commands/ping.py
+from bot.base import BaseCommand
+from bot.config import Config, Embed
+
+class cmd(BaseCommand):
+    name = "helloworld"
+    description = "Print hello world"
+
+
+    async def execute(self, interaction, option: str):
+        embed = Embed(title="Hello world")
+        if option == "extra":
+            embed.set_footer("Extra note")
+
+        await interaction.response.send_message("Hello world")
+    def check_permissions(self, interaction):
+        return True # to make it simple, let's return True for this one. In such permission-required commands, we can add more stuff inside this function. Note that you can take the user's roles and permissions in the interaction argument
+
+```
